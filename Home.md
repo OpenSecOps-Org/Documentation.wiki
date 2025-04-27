@@ -1,1 +1,1 @@
-x
+[test](docs/Foundation/OpenSecOps Foundation Installation Manual.docx.pdf)
